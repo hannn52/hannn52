@@ -1,6 +1,6 @@
 ### [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=lato&size=22&lines=Hi+There+👋)](https://git.io/typing-svg) 
 
-🔭 My main account: [Hanif Az-Zuhdi]([https://pages.github.com/](https://github.com/hanifazzuhdi))
+🔭 My main account: [Hanif Az-Zuhdi](https://github.com/hanifazzuhdi)
 
 <!--
 **hannn52/hannn52** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
